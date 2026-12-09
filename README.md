@@ -7,7 +7,7 @@ This repository provides attribution and source-specific notices for Wayori’s 
 - [Privacy policy](https://gist.github.com/lit-wall/5cb6fbabbc0fe0e130a9cf304214be4f)
 - [Support, subscription terms and limitations](https://gist.github.com/lit-wall/6ef307872f8e24b12f2fad0e02c8a85e)
 
-Map downloads contain source notices, modification records, conversion scripts and checksums. Read each source’s notices before reuse. HydroRIVERS geometry is excluded from the standalone source archive; its integrated application use is covered by a separate source-specific notice. The archive grants no rights in unrelated application content.
+Map downloads contain source notices, modification records, conversion scripts and checksums. Read each source’s notices before reuse. HydroRIVERS geometry is excluded from both the current first-release client and the standalone source archive. Historical HydroSHEDS notices in the archive do not describe the current client’s data use. The archive grants no rights in unrelated application content.
 
 Wayori maps and animated routes may be simplified or styled. They are for creative travel recaps, not navigation or official-boundary determinations.
 
